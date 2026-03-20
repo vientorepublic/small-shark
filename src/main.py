@@ -1,7 +1,4 @@
-from dotenv import load_dotenv
-load_dotenv()
-
-from bot import main
+from discord_adapter import main
 
 if __name__ == "__main__":
     main()

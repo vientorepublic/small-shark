@@ -10,8 +10,9 @@
 
 ```
 src/
-  main.py           # 진입점 (.env 로드 후 봇 실행)
-  bot.py            # Discord 봇 이벤트 및 명령어
+  main.py           # 진입점
+  discord_adapter.py # discord.py 이벤트 및 명령어 어댑터
+  bot_service.py    # 세션 관리 및 Ollama 연동 로직
   ollama_client.py  # Ollama REST API 클라이언트
 .env.example        # 환경변수 샘플
 requirements.txt
